@@ -70,3 +70,4 @@ papers_gits
 *.log
 *.tmp
 *.bak
+tmp/

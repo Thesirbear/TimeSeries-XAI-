@@ -1,8 +1,9 @@
 import torch
-from data import build_sequences, collate
-from run import move_transactions
 
-from xai_methods.ig import get_client, score_model
+from model_files.old_model.data import build_sequences, collate
+from model_files.old_model.run import move_transactions
+
+from .ig import get_client, score_model
 
 
 def timing(
